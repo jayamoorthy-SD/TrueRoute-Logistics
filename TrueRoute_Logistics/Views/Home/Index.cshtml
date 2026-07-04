@@ -1,0 +1,65 @@
+﻿@model TrueRoute_Logistics.ViewModels.DashboardViewModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h2 class="mb-4">TrueRoute Logistics Dashboard</h2>
+
+<div class="row">
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-white bg-primary">
+            <div class="card-body">
+                <h5>Total Customers</h5>
+                <h2>@Model.TotalCustomers</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-white bg-success">
+            <div class="card-body">
+                <h5>Total Shipments</h5>
+                <h2>@Model.TotalShipments</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-white bg-warning">
+            <div class="card-body">
+                <h5>Delivered</h5>
+                <h2>@Model.DeliveredShipments</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-white bg-info">
+            <div class="card-body">
+                <h5>In Transit</h5>
+                <h2>@Model.InTransitShipments</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-white bg-dark">
+            <div class="card-body">
+                <h5>Total Invoices</h5>
+                <h2>@Model.TotalInvoices</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-white bg-danger">
+            <div class="card-body">
+                <h5>Total Revenue</h5>
+                <h2>₹ @Model.TotalRevenue</h2>
+            </div>
+        </div>
+    </div>
+
+</div>
